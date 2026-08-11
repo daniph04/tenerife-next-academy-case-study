@@ -4,7 +4,11 @@ A stakeholder-led web project for Tenerife Next Academy, a football-training con
 
 The work combined product discovery, information architecture, content structure, responsive implementation, deployment preparation, analytics, privacy controls, and ongoing technical support. The source repository remains private; this public case study shows the product decisions, verified build state, and boundaries without exposing credentials or private stakeholder material.
 
-![Tenerife Next Academy homepage captured from the verified local production build](assets/homepage.png)
+## Explore the working website
+
+### [Open the interactive Tenerife Next Academy website →](https://tenerife-next-academy1.vercel.app/)
+
+The link opens the deployed Next.js product, not a screenshot or static mock-up. Visitors can move through the navigation, switch languages, review the program structure, and test the responsive contact journey. The stable Vercel project URL is used while the custom domain is unavailable at the registrar.
 
 ## The problem
 
@@ -33,29 +37,23 @@ AI coding tools substantially assisted implementation. I made the product and co
 
 ## Product walkthrough
 
-### 1. Establish the offer
+### 1. [Establish the offer](https://tenerife-next-academy1.vercel.app/)
 
 The homepage introduces the academy, the Tenerife setting, and the main planning action without forcing visitors through technical or operational detail.
 
-### 2. Make the facilities concrete
-
-![Facilities page showing the performance-base proposition](assets/facilities.png)
+### 2. [Make the facilities concrete](https://tenerife-next-academy1.vercel.app/facilities)
 
 The facilities route turns a broad “training in Tenerife” claim into specific components: natural-grass fields, a 50 m pool, gym and strength areas, recovery options, accommodation, and proximity to the island.
 
-### 3. Explain the destination
-
-![Tenerife destination page](assets/tenerife-page.png)
+### 3. [Explain the destination](https://tenerife-next-academy1.vercel.app/tenerife)
 
 The destination content supports the sporting offer with travel, climate, recovery, and island context. It is a separate decision layer rather than a decorative gallery.
 
-### 4. Convert interest into a structured enquiry
-
-<p align="center">
-  <img src="assets/mobile-contact.png" alt="Responsive Tenerife Next Academy contact journey" width="390" />
-</p>
+### 4. [Convert interest into a structured enquiry](https://tenerife-next-academy1.vercel.app/contact)
 
 The contact journey asks visitors to plan around a roster, dates, and goals. The responsive version keeps the main actions and program information usable on a phone.
+
+The dated screenshots remain in [`assets/`](assets/) as build evidence, but the interactive website is the primary presentation.
 
 ## Verified implementation
 
@@ -72,11 +70,11 @@ The contact journey asks visitors to plan around a roster, dates, and goals. The
 
 See [Build and release audit](docs/BUILD-AND-RELEASE-AUDIT.md) for the exact checks and open gates.
 
-## Current release gates
+## Live status and release boundaries
 
-This repository does **not** claim that the site is currently production-available.
+The interactive deployment was verified as publicly accessible on 11 August 2026 through the Vercel project URL above.
 
-- The configured public domain did not resolve during verification on 11 August 2026.
+- The custom domain is currently unavailable because the registrar has placed it on `clientHold`; the Vercel project URL provides direct access to the production deployment in the meantime.
 - `npm audit` reported seven dependency advisories: one low and six high, including transitive findings involving the Next.js dependency tree. They require triage before a clean security claim can be made.
 - The private compliance inventory marks some experience photography as requiring image-rights confirmation, including possible minors. Those photographs are intentionally excluded from this public case study.
 - No claims are made about traffic, leads, conversions, revenue, or customer outcomes.
