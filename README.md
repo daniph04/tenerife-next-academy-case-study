@@ -4,11 +4,11 @@ A stakeholder-led web project for Tenerife Next Academy, a football-training con
 
 The work combined product discovery, information architecture, content structure, responsive implementation, deployment preparation, analytics, privacy controls, and ongoing technical support. The source repository remains private; this public case study shows the product decisions, verified build state, and boundaries without exposing credentials or private stakeholder material.
 
-## Explore the working website
+## Official website
 
-### [Open the interactive Tenerife Next Academy website →](https://tenerife-next-academy1.vercel.app/)
+### [Visit Tenerife Next Academy →](https://tenerifenextacademy.com/)
 
-The link opens the deployed Next.js product, not a screenshot or static mock-up. Visitors can move through the navigation, switch languages, review the program structure, and test the responsive contact journey. The stable Vercel project URL is used while the custom domain is unavailable at the registrar.
+This case study links to the organization’s official domain. It does not mirror or host the website, and the Vercel project URL is not presented as a separate public product.
 
 ## The problem
 
@@ -37,23 +37,23 @@ AI coding tools substantially assisted implementation. I made the product and co
 
 ## Product walkthrough
 
-### 1. [Establish the offer](https://tenerife-next-academy1.vercel.app/)
+### 1. Establish the offer
 
 The homepage introduces the academy, the Tenerife setting, and the main planning action without forcing visitors through technical or operational detail.
 
-### 2. [Make the facilities concrete](https://tenerife-next-academy1.vercel.app/facilities)
+### 2. Make the facilities concrete
 
 The facilities route turns a broad “training in Tenerife” claim into specific components: natural-grass fields, a 50 m pool, gym and strength areas, recovery options, accommodation, and proximity to the island.
 
-### 3. [Explain the destination](https://tenerife-next-academy1.vercel.app/tenerife)
+### 3. Explain the destination
 
 The destination content supports the sporting offer with travel, climate, recovery, and island context. It is a separate decision layer rather than a decorative gallery.
 
-### 4. [Convert interest into a structured enquiry](https://tenerife-next-academy1.vercel.app/contact)
+### 4. Convert interest into a structured enquiry
 
 The contact journey asks visitors to plan around a roster, dates, and goals. The responsive version keeps the main actions and program information usable on a phone.
 
-The dated screenshots remain in [`assets/`](assets/) as build evidence, but the interactive website is the primary presentation.
+The dated screenshots remain in [`assets/`](assets/) as build evidence. The official website is the primary presentation once its domain resolves normally.
 
 ## Verified implementation
 
@@ -72,9 +72,9 @@ See [Build and release audit](docs/BUILD-AND-RELEASE-AUDIT.md) for the exact che
 
 ## Live status and release boundaries
 
-The interactive deployment was verified as publicly accessible on 11 August 2026 through the Vercel project URL above.
+The implementation and Vercel configuration were reviewed on 11 August 2026, but the official domain did not resolve normally on that date.
 
-- The custom domain is currently unavailable because the registrar has placed it on `clientHold`; the Vercel project URL provides direct access to the production deployment in the meantime.
+- The domain is currently unavailable because its registrar status includes `clientHold`. Restoring the official URL is a registrar/DNS task, not a case-study deployment task.
 - `npm audit` reported seven dependency advisories: one low and six high, including transitive findings involving the Next.js dependency tree. They require triage before a clean security claim can be made.
 - The private compliance inventory marks some experience photography as requiring image-rights confirmation, including possible minors. Those photographs are intentionally excluded from this public case study.
 - No claims are made about traffic, leads, conversions, revenue, or customer outcomes.
