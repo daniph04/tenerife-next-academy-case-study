@@ -1,4 +1,10 @@
-# Tenerife Next Academy — Website Delivery Case Study
+<a href="https://tenerifenextacademy.com/"><img src="assets/banner.svg" width="100%" alt="Tenerife Next Academy: website delivery case study. Bilingual website for a football training-trip programme, live since November 2024."></a>
+
+<p align="center">
+  <a href="https://tenerifenextacademy.com/"><img src="assets/btn-open.svg" height="36" alt="Visit the website"></a>
+  <a href="#what-i-contributed"><img src="assets/btn-docs.svg" height="36" alt="What I did"></a>
+  <a href="https://daniph04.github.io"><img src="assets/btn-dani.svg" height="36" alt="Ask DANI about it"></a>
+</p>
 
 A stakeholder-led web project for Tenerife Next Academy, a football-training concept for teams, academies, university programs, players, and families planning training periods in Tenerife.
 
@@ -53,7 +59,7 @@ The destination content supports the sporting offer with travel, climate, recove
 
 The contact journey asks visitors to plan around a roster, dates, and goals. The responsive version keeps the main actions and program information usable on a phone.
 
-The dated screenshots remain in [`assets/`](assets/) as build evidence. The official website is the primary presentation once its domain resolves normally.
+The dated screenshots remain in [`assets/`](assets/) as build evidence. The official website is the primary presentation.
 
 ## Verified implementation
 
@@ -72,9 +78,9 @@ See [Build and release audit](docs/BUILD-AND-RELEASE-AUDIT.md) for the exact che
 
 ## Live status and release boundaries
 
-The implementation and Vercel configuration were reviewed on 11 August 2026, but the official domain did not resolve normally on that date.
+The implementation and Vercel configuration were reviewed on 11 August 2026, when the official domain did not resolve normally. It was working again when checked on 18 December 2026.
 
-- The domain is currently unavailable because its registrar status includes `clientHold`. Restoring the official URL is a registrar/DNS task, not a case-study deployment task.
+- In August the domain was unavailable because its registrar status included `clientHold`, a registrar matter and not a problem with the build.
 - `npm audit` reported seven dependency advisories: one low and six high, including transitive findings involving the Next.js dependency tree. They require triage before a clean security claim can be made.
 - The private compliance inventory marks some experience photography as requiring image-rights confirmation, including possible minors. Those photographs are intentionally excluded from this public case study.
 - No claims are made about traffic, leads, conversions, revenue, or customer outcomes.
