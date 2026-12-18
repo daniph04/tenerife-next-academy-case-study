@@ -2,6 +2,8 @@
 
 Audit date: **11 August 2026**
 
+> **Historical snapshot.** The checks and checklist below describe the August build. On 18 December 2026 the official website responded successfully over HTTPS (HTTP 200), so the August DNS failure is no longer the observed state. Dependency, contact-delivery and media-rights checks have not been repeated as part of this public-repository review.
+
 ## Commands executed
 
 ```text

@@ -1,37 +1,19 @@
-# Privacy, media, and evidence boundaries
+# Media, privacy and source boundaries
 
-## Stakeholder and source
+This website supports a real organisation. Its application source, internal working files and service configuration remain private.
 
-The website supports a real stakeholder and uses organization-supplied content and media. The application source remains private. This public repository contains only selected screenshots and an architectural explanation.
+## What is published here
 
-## Media rights
+The public screenshots show the scenic homepage, facilities, Tenerife destination and mobile contact journey. They were captured from the local build on **11 August 2026**.
 
-The private source repository includes a compliance inventory. It identifies experience photographs whose subject ages and image permissions require confirmation, including a possible-minor risk.
+This case study does not redistribute the experience gallery with identifiable players, customer enquiries or private stakeholder documents. Publication permission for other organisation-supplied photographs remains a separate production check; this repository is not a statement that all media rights have been cleared.
 
-For that reason, this public case study uses only:
+## Data handling
 
-- the scenic homepage;
-- the facilities proposition;
-- the Tenerife destination page;
-- the mobile contact journey.
+The implementation includes privacy, terms, cookies and legal-notice routes, and consent-aware behaviour for selected third-party content. Contact delivery uses environment-based service configuration. The existence of those routes is not a legal certification or a current assessment of production security.
 
-It does not republish the Houston experience gallery or other images with identifiable players.
+The [build review](BUILD-AND-RELEASE-AUDIT.md) records the dated checks and remaining questions. The official website was reachable on **18 December 2026**; the application and its dependencies were not re-audited in that check.
 
-## Data and privacy controls
+## Authorship and results
 
-The site includes privacy, terms, cookies, and legal-notice routes. It also contains consent-aware behaviour around selected third-party content. Contact delivery uses environment-based service configuration rather than credentials committed to the repository.
-
-These controls demonstrate implementation intent; they are not a legal certification. Production readiness still depends on stakeholder review, data-flow confirmation, live-domain testing, and current policy text.
-
-## Claims not made
-
-- no traffic or conversion results;
-- no lead or revenue attribution;
-- no claim that the public domain is currently available;
-- no claim that all dependencies are vulnerability-free;
-- no claim that all supplied media has final publication permission;
-- no claim of complete manual authorship of the code.
-
-## AI assistance
-
-AI coding tools substantially assisted the private implementation. Daniel directed the product structure, supplied the requirements and constraints, reviewed the output, ran the verification, and documented open issues. The case study describes that contribution without treating tool use as either sole authorship or a substitute for review.
+AI coding tools substantially assisted the implementation. I directed the product structure, supplied requirements and constraints, reviewed generated changes and tested the site. No traffic, conversion, lead or revenue result is claimed.
