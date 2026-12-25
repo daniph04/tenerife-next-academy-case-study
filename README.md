@@ -8,15 +8,11 @@
 
 # Tenerife Next Academy
 
-**The website of a soccer training program in Tenerife, in English and Spanish. I've been building and looking after it since 2024.**
+Coaches ask about the fields. Families ask where the players will sleep and what the trip includes. This is the website that answers them, in English and Spanish.
 
-**The problem.** Coaches, teams and families want to know different things before they write: what the fields are like, where they would sleep, what the trip includes.
+I do it with the owner of Tenerife Next Academy. I build it with AI coding tools and check every change on a computer and on a phone. In September 2026 the mobile home page got 99 out of 100 in a speed test. I haven't measured how many customers it brings.
 
-**What I did.** I work directly with the owner. We talk about what people ask, and I turn that into pages and keep the site updated. I build it with AI coding tools, and I check every change on a computer and on a phone.
-
-**What came out.** The site is online in both languages, with a contact form. In a September 2026 test, the mobile home page scored 99 out of 100 for performance. I haven't measured how many customers it brings, so I don't claim any.
-
-**What I learned.** The hard part isn't the code. It's knowing what each person needs to read before they decide to write.
+The code is private. Here you can see how the site is organized and some screenshots.
 
 **[Visit the website →](https://www.tenerifenextacademy.com/)**
 
